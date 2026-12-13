@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" width="420" height="420"><defs><style>@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&amp;family=Montserrat:wght@500;600&amp;display=swap');</style><radialGradient id="bg" cx="50%" cy="38%" r="70%"><stop offset="0" stop-color="#1E3A8A"/><stop offset="1" stop-color="#13235B"/></radialGradient><path id="arcA" d="M 40,210 A 170,170 0 0 1 380,210" fill="none"/></defs>
+<circle cx="210" cy="210" r="205" fill="url(#bg)"/>
+<circle cx="210" cy="210" r="194" fill="none" stroke="#E8B730" stroke-width="2"/>
+<text font-family="Montserrat, 'Helvetica Neue', Arial, sans-serif" font-weight="600" font-size="14" letter-spacing="3" fill="#F6D26B">
+ <textPath href="#arcA" startOffset="50%" text-anchor="middle">INTERNATIONAL MUSIC COMPETITION</textPath></text>
+<path d="M274.00,88.15 L276.59,95.59 L284.46,95.75 L278.18,100.51 L280.47,108.05 L274.00,103.55 L267.53,108.05 L269.82,100.51 L263.54,95.75 L271.41,95.59 Z" fill="#E8B730"/>
+<path d="M320.85,135.00 L323.44,142.44 L331.31,142.60 L325.04,147.36 L327.32,154.90 L320.85,150.40 L314.39,154.90 L316.67,147.36 L310.39,142.60 L318.26,142.44 Z" fill="#E8B730"/>
+<path d="M338.00,199.00 L340.59,206.44 L348.46,206.60 L342.18,211.36 L344.47,218.90 L338.00,214.40 L331.53,218.90 L333.82,211.36 L327.54,206.60 L335.41,206.44 Z" fill="#E8B730"/>
+<path d="M320.85,263.00 L323.44,270.44 L331.31,270.60 L325.04,275.36 L327.32,282.90 L320.85,278.40 L314.39,282.90 L316.67,275.36 L310.39,270.60 L318.26,270.44 Z" fill="#E8B730"/>
+<path d="M274.00,309.85 L276.59,317.29 L284.46,317.45 L278.18,322.21 L280.47,329.75 L274.00,325.25 L267.53,329.75 L269.82,322.21 L263.54,317.45 L271.41,317.29 Z" fill="#E8B730"/>
+<path d="M210.00,327.00 L212.59,334.44 L220.46,334.60 L214.18,339.36 L216.47,346.90 L210.00,342.40 L203.53,346.90 L205.82,339.36 L199.54,334.60 L207.41,334.44 Z" fill="#E8B730"/>
+<path d="M146.00,309.85 L148.59,317.29 L156.46,317.45 L150.18,322.21 L152.47,329.75 L146.00,325.25 L139.53,329.75 L141.82,322.21 L135.54,317.45 L143.41,317.29 Z" fill="#E8B730"/>
+<path d="M99.15,263.00 L101.74,270.44 L109.61,270.60 L103.33,275.36 L105.61,282.90 L99.15,278.40 L92.68,282.90 L94.96,275.36 L88.69,270.60 L96.56,270.44 Z" fill="#E8B730"/>
+<path d="M82.00,199.00 L84.59,206.44 L92.46,206.60 L86.18,211.36 L88.47,218.90 L82.00,214.40 L75.53,218.90 L77.82,211.36 L71.54,206.60 L79.41,206.44 Z" fill="#E8B730"/>
+<path d="M99.15,135.00 L101.74,142.44 L109.61,142.60 L103.33,147.36 L105.61,154.90 L99.15,150.40 L92.68,154.90 L94.96,147.36 L88.69,142.60 L96.56,142.44 Z" fill="#E8B730"/>
+<path d="M146.00,88.15 L148.59,95.59 L156.46,95.75 L150.18,100.51 L152.47,108.05 L146.00,103.55 L139.53,108.05 L141.82,100.51 L135.54,95.75 L143.41,95.59 Z" fill="#E8B730"/>
+<g transform="translate(206,98) scale(0.62)" fill="#E8B730"><ellipse cx="0" cy="0" rx="10" ry="7" transform="rotate(-22)"/><rect x="7.2" y="-44" width="3" height="42"/><path d="M10.2,-44 C12,-34 26,-30 22,-12 C21,-20 16,-25 10.2,-27 Z"/></g>
+<text x="210" y="218" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-style="italic" font-weight="600" font-size="52" fill="#fff">Talents</text>
+<text x="210" y="256" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-weight="600" font-size="27" fill="#fff" letter-spacing="1">of the World</text>
+<line x1="164" y1="276" x2="256" y2="276" stroke="#E8B730" stroke-width="1.5"/>
+</svg>
